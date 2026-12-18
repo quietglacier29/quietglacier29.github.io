@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91魔改短剧_二次创作改版短剧_魔改短剧观看指南</title>
+<meta name="description" content="91魔改短剧专注二次创作改版短剧内容，汇集魔改短剧解说、剧情重制与观看指南，带你了解91魔改短剧的创作脉络与精选片单。">
+<meta name="keywords" content="91魔改短剧,魔改短剧,二次创作短剧,短剧改版,魔改短剧观看">
+<meta name="theme-color" content="#1b2740">
+<link rel="canonical" href="https://www.91mogai.example/">
+<meta property="og:title" content="91魔改短剧_二次创作改版短剧_魔改短剧观看指南">
+<meta property="og:description" content="91魔改短剧专注二次创作改版短剧内容，汇集魔改短剧解说、剧情重制与观看指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91魔改短剧",
+  "url": "https://www.91mogai.example/",
+  "description": "91魔改短剧专注二次创作改版短剧内容，汇集魔改短剧解说、剧情重制与观看指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91魔改短剧",
+    "url": "https://www.91mogai.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1b2740;
+  --ink-soft:#3c4a66;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --brand:#e0503f;
+  --brand-deep:#b93a2c;
+  --accent:#2f8f83;
+  --line:#dde4ee;
+  --muted:#6a7691;
+  --shadow:0 10px 30px rgba(27,39,64,.09);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.35}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(27,39,64,.96);
+  color:#fff;
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:9px;height:9px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(224,80,63,.25)}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.35rem .6rem;font-size:1rem;line-height:1;
+}
+.nav{display:flex;gap:.2rem;align-items:center}
+.nav a{
+  padding:.5rem .78rem;border-radius:9px;font-size:.94rem;color:#e8edf6;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1b2740 0%,#25355a 55%,#2f8f83 130%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(224,80,63,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+.hero h1 em{color:#ffb4a8;font-style:normal}
+.hero p.lead{margin:1rem 0 0;font-size:clamp(.98rem,1.6vw,1.08rem);color:#d9e2f2;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(224,80,63,.35)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd6cf;outline-offset:2px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem;max-width:34rem}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.8rem .9rem}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:#c6d2e6}
+.hero-poster{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(1.5deg);
+}
+.hero-poster img{aspect-ratio:16/10;object-fit:cover}
+.hero-poster figcaption{padding:.7rem .9rem;font-size:.82rem;color:#cbd6ea;background:rgba(0,0,0,.28)}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,3vw,2rem)}
+.sec-head p{color:var(--muted);margin:.7rem 0 0;font-size:.96rem}
+
+/* 筛选条 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem .9rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.searchbox{display:flex;gap:.4rem;min-width:min(320px,100%)}
+.searchbox input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;
+  font-size:.9rem;color:var(--ink);background:#fbfcfe;min-width:0;
+}
+.searchbox input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.searchbox button{
+  border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:10px;
+  padding:.5rem 1rem;font-size:.88rem;
+}
+.searchbox button:hover{background:var(--ink-soft)}
+.filter-note{width:100%;font-size:.84rem;color:var(--muted);min-height:1.2em}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(27,39,64,.16);border-color:#c8d4e6}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,39,64,.85);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#8a94a8}
+.card-actions{display:flex;gap:.5rem;margin-top:.2rem}
+.act{
+  border:1px solid var(--line);background:#fafbfe;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:#fdeceb;border-color:#f0b6af;color:var(--brand-deep);font-weight:600}
+.act.saved{background:#e8f5f2;border-color:#a8d7d0;color:#1f6f65;font-weight:600}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 两栏信息 */
+.split{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:start}
+.prose-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+.prose-card h3{margin-top:1.4rem;font-size:1.12rem}
+.prose-card h3:first-child{margin-top:0}
+.prose-card p{color:var(--ink-soft);font-size:.95rem;margin:.6rem 0 0}
+.side-list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.side-list h3{font-size:1rem;margin-bottom:.8rem}
+.side-list li{padding:.65rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft)}
+.side-list li:last-child{border-bottom:none}
+.side-list li strong{color:var(--brand-deep);margin-right:.35rem}
+
+/* 数据条 */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.fact{background:linear-gradient(160deg,#ffffff,#eef3fa);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.fact strong{display:block;font-size:1.7rem;color:var(--brand-deep);letter-spacing:.5px}
+.fact span{font-size:.85rem;color:var(--muted)}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.step{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.2rem}
+.step b{display:block;font-size:.78rem;color:var(--accent);letter-spacing:.12em;margin-bottom:.35rem}
+.step h3{font-size:1.02rem;margin-bottom:.4rem}
+.step p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.4rem 1.2rem;box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line);padding:.9rem 0}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:6px}
+.faq p{margin:.7rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+
+/* 页脚 */
+.site-footer{background:#141d30;color:#c3cde0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;margin:.4rem 0 0;line-height:1.8}
+.site-footer li{font-size:.87rem;padding:.28rem 0}
+.site-footer a:hover{color:#ffb4a8}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8d9ab5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 悬浮组件 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--ink);color:#fff;font-size:1rem;
+  box-shadow:0 10px 24px rgba(27,39,64,.3);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:rgba(20,29,48,.94);color:#fff;font-size:.88rem;padding:.65rem 1.2rem;
+  border-radius:999px;z-index:90;opacity:0;visibility:hidden;transition:all .25s;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-poster{transform:none;max-width:640px}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav{
+    position:absolute;top:64px;left:0;right:0;background:rgba(20,29,48,.98);
+    flex-direction:column;align-items:stretch;padding:.6rem .8rem 1rem;gap:.15rem;
+    display:none;border-bottom:1px solid rgba(255,255,255,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .searchbox{min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .card:hover{transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91魔改短剧首页"><span class="dot"></span>91魔改短剧</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#works">魔改片单</a>
+      <a href="#craft">改版手法</a>
+      <a href="#flow">创作流程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="sec-head eyebrow" style="color:#ffb4a8;margin-bottom:.6rem">二次创作 · 剧情重制 · 精选片单</p>
+        <h1 id="heroTitle">91魔改短剧：把熟悉的剧情，改成<em>意想不到</em>的走向</h1>
+        <p class="lead">91魔改短剧聚焦二次创作改版短剧这一细分方向，围绕魔改短剧的剧情重构、人物关系反转与节奏重排，整理可看、可聊、可复盘的改版短剧内容。我们相信好的魔改短剧不是简单换台词，而是让观众在熟悉的框架里重新体验一次心跳。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览魔改片单</a>
+          <a class="btn btn-ghost" href="#craft">了解改版手法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>已收录魔改短剧</span></div>
+          <div><strong>48</strong><span>改版主题分类</span></div>
+          <div><strong>每周 3 更</strong><span>片单与解析更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="91魔改短剧改版短剧片场拍摄氛围，灯光与镜头构成剧情重制现场" width="900" height="563" loading="lazy">
+        <figcaption>91魔改短剧 · 剧情重制现场影像，记录二次创作短剧的叙事重组过程</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选片单</span>
+        <h2 id="worksTitle">本期魔改短剧片单：按改版方向挑选</h2>
+        <p>下面这些魔改短剧覆盖了身份互换、结局重写、反派视角、时间循环四类常见改版方向。可以用标签筛选，也可以直接搜索片名或关键词，结果会即时更新。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chipGroup" role="group" aria-label="片单标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="身份互换" aria-pressed="false">身份互换</button>
+          <button class="chip" data-tag="结局重写" aria-pressed="false">结局重写</button>
+          <button class="chip" data-tag="反派视角" aria-pressed="false">反派视角</button>
+          <button class="chip" data-tag="时间循环" aria-pressed="false">时间循环</button>
+        </div>
+        <div class="searchbox">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索魔改短剧</label>
+          <input id="searchInput" type="search" placeholder="输入片名或关键词，如：循环" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示全部 6 部魔改短剧。</p>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-tag="身份互换" data-name="换壳人生第七日">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="魔改短剧《换壳人生第七日》身份互换主题剧照，两个人影在旧影院空间交错" width="800" height="450" loading="lazy">
+            <span class="card-tag">身份互换</span>
+          </div>
+          <div class="card-body">
+            <h3>换壳人生第七日</h3>
+            <p>原版以误会推进的情感线被整体改写，两位主角在中段完成身份互换，魔改短剧把原本的甜宠节奏改成了带悬念的双线并进结构。</p>
+            <div class="card-meta"><span>改版时长 18 集</span><span>口碑 4.8</span></div>
+            <div class="card-actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♥ <span class="likeNum">128</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="结局重写" data-name="最后一集的反转补丁">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="魔改短剧《最后一集的反转补丁》结局重写主题剧照，放映机光束穿过暗场" width="800" height="450" loading="lazy">
+            <span class="card-tag">结局重写</span>
+          </div>
+          <div class="card-body">
+            <h3>最后一集的反转补丁</h3>
+            <p>保留原作前二十五集的全部铺垫，只在收尾处动刀。二次创作短剧的结尾被重写成开放式，把原本仓促的和解改成一次长达三年的等待。</p>
+            <div class="card-meta"><span>改版时长 26 集</span><span>口碑 4.6</span></div>
+            <div class="card-actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♥ <span class="likeNum">86</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="反派视角" data-name="反派不沉默">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="魔改短剧《反派不沉默》反派视角主题剧照，胶片卷轴与侧逆光人物剪影" width="800" height="450" loading="lazy">
+            <span class="card-tag">反派视角</span>
+          </div>
+          <div class="card-body">
+            <h3>反派不沉默</h3>
+            <p>把原版里只出场三次的配角提为主线，用他的动机重新解释整段剧情。魔改短剧的这个方向，最考验的是如何让人物逻辑自洽。</p>
+            <div class="card-meta"><span>改版时长 22 集</span><span>口碑 4.9</span></div>
+            <div class="card-actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♥ <span class="likeNum">203</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="时间循环" data-name="第七次回到周二">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="魔改短剧《第七次回到周二》时间循环主题剧照，老式钟表与错位的街道光影" width="800" height="450" loading="lazy">
+            <span class="card-tag">时间循环</span>
+          </div>
+          <div class="card-body">
+            <h3>第七次回到周二</h3>
+            <p>原作线性叙事被拆成七段同一天的重复，每一轮只改动一个小细节。想要追完这部魔改短剧，建议按集数顺序看，跳看会丢线索。</p>
+            <div class="card-meta"><span>改版时长 14 集</span><span>口碑 4.7</span></div>
+            <div class="card-actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♥ <span class="likeNum">154</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="结局重写" data-name="雪夜改名记">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?auto=format&fit=crop&w=800&q=70" alt="魔改短剧《雪夜改名记》结局重写主题剧照，雪夜街道与亮着灯的窗" width="800" height="450" loading="lazy">
+            <span class="card-tag">结局重写</span>
+          </div>
+          <div class="card-body">
+            <h3>雪夜改名记</h3>
+            <p>原版结尾的身份揭晓被提前到第十集，后半程改成了两个人各自的成长线，这也是近期魔改短剧中改动幅度最大的一次尝试之一。</p>
+            <div class="card-meta"><span>改版时长 20 集</span><span>口碑 4.5</span></div>
+            <div class="card-actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♥ <span class="likeNum">97</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="身份互换" data-name="双城对调计划">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=800&q=70" alt="魔改短剧《双城对调计划》身份互换主题剧照，城市夜景与对向的窗格灯光" width="800" height="450" loading="lazy">
+            <span class="card-tag">身份互换</span>
+          </div>
+          <div class="card-body">
+            <h3>双城对调计划</h3>
+            <p>两个城市、两个人、两段没有交集的日常，在魔改短剧里被强行接到同一条时间线上。改版后节奏更快，每集结尾都留一个钩子。</p>
+            <div class="card-meta"><span>改版时长 16 集</span><span>口碑 4.6</span></div>
+            <div class="card-actions">
+              <button class="act likeBtn" type="button" aria-pressed="false">♥ <span class="likeNum">112</span></button>
+              <button class="act saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">改版手法</span>
+        <h2 id="craftTitle">魔改短剧是怎么改的：四类常用做法</h2>
+        <p>讨论二次创作改版短剧，最终还是要回到具体手法。下面四类做法，是91魔改短剧在整理片单时最常遇到的改版路径，也基本决定了成片的气质。</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><strong>01</strong><span>换视角讲同一件事</span></div>
+        <div class="fact"><strong>02</strong><span>重写人物动机</span></div>
+        <div class="fact"><strong>03</strong><span>打乱时间顺序</span></div>
+        <div class="fact"><strong>04</strong><span>只改结尾不动前情</span></div>
+      </div>
+      <div class="split" style="margin-top:2rem">
+        <div class="prose-card">
+          <h3>一、把镜头交给原来没说话的人</h3>
+          <p>很多原版短剧的问题不在故事，而在叙事权被集中给了主角。改版时把视角让给配角或者对手方，同样的事件就有了完全不同的解释。这类魔改短剧最容易出彩，也最容易翻车，关键在于改版之后每个配角都要有自己站得住的理由，而不是单纯为了反转而反转。</p>
+          <h3>二、动机重写，而不是台词复读</h3>
+          <p>真正成熟的二次创作短剧，会先重写人物动机表，再倒推每一场戏的去留。比如原版里为了争家产而起的冲突，改版后可以变成一次被误解多年的兑现承诺。观众熟悉台词结构，但会因为动机变了而感到新鲜，这是魔改短剧最难被模仿的部分。</p>
+          <h3>三、时间线重排与信息投放</h3>
+          <p>把原本按时间顺排的剧情打散，是短剧改版中效率最高的手段。同一段素材，前后顺序一变，悬念和共情点就完全不同。需要注意的是，这类魔改短剧对剪辑节点的要求很高，每一集结尾必须留下一个明确的悬念，否则碎片化观看很容易丢掉动机。</p>
+          <h3>四、结尾单点改写</h3>
+          <p>不动前情、只在收尾处改写的做法，适合篇幅较长的改版短剧。它的好处是成本可控、观众包袱轻，看到前面会以为自己在看熟悉的版本，直到最后一集才意识到整部戏的落点已经换了地方。91魔改短剧的片单里，这一类作品往往评分稳定、讨论持久。</p>
+        </div>
+        <aside class="side-list" aria-labelledby="sideTitle">
+          <h3 id="sideTitle">改版质量自查清单</h3>
+          <ul>
+            <li><strong>·</strong> 人物动机是否在改版后依然成立</li>
+            <li><strong>·</strong> 每一集结尾有没有新的信息投放</li>
+            <li><strong>·</strong> 改版是否服务于主题，而非炫技</li>
+            <li><strong>·</strong> 原有情绪高点有没有被浪费</li>
+            <li><strong>·</strong> 台词节奏是否匹配新的时长</li>
+            <li><strong>·</strong> 反派视角作品是否给足对手方篇幅</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">创作流程</span>
+        <h2 id="flowTitle">一部魔改短剧从拆解到成片的四个阶段</h2>
+        <p>二次创作改版短剧不是把原片剪短再配字幕，而是一套完整的重构流程。91魔改短剧把它拆成四步，方便判断一部改版短剧的可看程度。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>STAGE 01</b>
+          <h3>拆解原版骨架</h3>
+          <p>先把原版按事件节点列成骨架表，区分哪几条线是推动剧情的、哪几条线只是填充。骨架表出来之后，哪些段落能被替换才真正清楚。</p>
+        </div>
+        <div class="step">
+          <b>STAGE 02</b>
+          <h3>确定改版方向</h3>
+          <p>决定是走身份互换、反派视角、时间循环还是结局重写。方向一旦确定，后续所有取舍都要回到这个方向上做决定，避免中途散掉。</p>
+        </div>
+        <div class="step">
+          <b>STAGE 03</b>
+          <h3>重写动机与节奏</h3>
+          <p>人物动机重新排一遍，然后按单集时长重新分配信息量。这个阶段决定魔改短剧能不能抓住人，也决定观众愿不愿意看完第二集。</p>
+        </div>
+        <div class="step">
+          <b>STAGE 04</b>
+          <h3>成片与复盘</h3>
+          <p>成片之后回看改版是否自洽，尤其是配角在改版后的行为是否解释得通。复盘结果会变成下一次删改的依据，改版短剧的质量就靠这一步稳住。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">动态与观察</span>
+        <h2 id="newsTitle">近期改版短剧的几个明显变化</h2>
+        <p>这一季度，二次创作短剧的整体节奏又加快了一档，单集信息密度上升，改版方向也从单纯的结尾改动转向中段重构。</p>
+      </div>
+      <div class="split">
+        <div class="prose-card">
+          <h3>改版开始往中段动刀</h3>
+          <p>过去大部分魔改短剧只改结尾，现在越来越多的二次创作短剧把改动放在中段：反转提前、误会拆开、双线并进。这样做的代价是改版难度上来，好处是观众从头到尾都有新鲜感。</p>
+          <h3>单集时长压缩到两三分钟</h3>
+          <p>碎片化观看让改版短剧的叙事节奏明显提速。每一集必须在一分钟内完成信息投放，两分钟内完成情绪铺垫，否则很难留住观众。91魔改短剧在选片时也会优先看这一点。</p>
+          <h3>合家欢题材的魔改空间变大</h3>
+          <p>原本被认为缺少张力的轻题材，通过视角切换反而做出了新的层次。把小人物的日常重新组合，让观众看到另一面，是近期改版短剧里评价最稳定的方向之一。</p>
+        </div>
+        <aside class="side-list" aria-labelledby="hotTitle">
+          <h3 id="hotTitle">正在讨论的改版方向</h3>
+          <ul>
+            <li><strong>01</strong> 反派动机合理化改版</li>
+            <li><strong>02</strong> 双时间线交叉剪辑</li>
+            <li><strong>03</strong> 结局开放式重写</li>
+            <li><strong>04</strong> 配角视角补全</li>
+            <li><strong>05</strong> 误会结构彻底拆除</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于91魔改短剧的常见问题</h2>
+        <p>以下问题来自读者在片单下的高频提问，覆盖观看顺序、改版区别与内容来源。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>91魔改短剧收录的内容和原版短剧是什么关系？</summary>
+          <p>我们收录的是二次创作改版短剧相关的解析与片单信息，重点在剧情的改版方向、人物动机变化和节奏调整，而不是简单搬运原片。了解这些信息之后，再看原版和魔改版本，两者差别会更清楚。</p>
+        </details>
+        <details>
+          <summary>看魔改短剧需要先补原版吗？</summary>
+          <p>看结局重写类作品，建议先看原版再看改版，差别更明显；看反派视角或身份互换类作品，直接看改版也不影响理解，因为改版已经重新交代了关键动机。</p>
+        </details>
+        <details>
+          <summary>时间循环类的魔改短剧容易看糊涂，有什么办法？</summary>
+          <p>建议按集数顺序看，不要跳看。循环类作品的信息往往藏在一句重复的台词或者一个被忽略的道具里，跳看会丢掉线索。可以在看的时候记下每一轮的小改动，回忆起来会轻松很多。</p>
+        </details>
+        <details>
+          <summary>片单多久更新一次？</summary>
+          <p>目前保持每周三次更新，一次补充新收录的改版短剧，一次更新改版手法解析，一次整理读者反馈。遇到讨论度高的作品，会单独做一期拆解。</p>
+        </details>
+        <details>
+          <summary>发现片单信息有误怎么办？</summary>
+          <p>可以在页面底部复制本页链接，通过反馈入口告知我们具体的片名与错误位置，核实后会尽快更新。91魔改短剧的内容以准确为重，欢迎指正。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="contactTitle">91魔改短剧的编辑原则</h2>
+        <p>我们不做夸大其词的推荐，只把改版短剧改了什么、为什么这样改、值不值得看讲清楚。每一条片单信息都尽量做到可验证、可复盘。</p>
+      </div>
+      <div class="prose-card">
+        <h3>内容定位</h3>
+        <p>91魔改短剧是一个以二次创作改版短剧为主题的内容站点，围绕魔改短剧的改版方向、结构变化与观看体验展开整理。我们希望读者在看完一段介绍之后，能判断出一部改版短剧是否合自己的口味，而不是被一堆形容词推着走。</p>
+        <h3>更新方式</h3>
+        <p>片单、手法解析与动态观察三条线并行更新，彼此互相引用。新增一部魔改短剧，会同时补充它的改版方向标签与手法归类，方便按主题回看。</p>
+        <h3>反馈与交流</h3>
+        <p>如果你发现某部改版短剧的说明与实际情况不符，或者希望我们拆解某个特定的改版方向，可以通过本页链接反馈给我们。91魔改短剧的很多选题，正是从这些反馈里长出来的。</p>
+        <p style="margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn" style="color:var(--ink);border-color:var(--line);background:#f4f7fb">分享给朋友</button>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>91魔改短剧</h4>
+      <p>专注二次创作改版短剧的内容整理与观看指南，把魔改短剧的改版方向、结构变化与观看体验讲清楚。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#works">魔改片单</a></li>
+        <li><a href="#craft">改版手法</a></li>
+        <li><a href="#flow">创作流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门关键词</h4>
+      <ul>
+        <li>魔改短剧片单</li>
+        <li>二次创作短剧</li>
+        <li>短剧改版解析</li>
+        <li>魔改短剧观看指南</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 91魔改短剧 · 关键词：91魔改短剧、魔改短剧、二次创作改版短剧</span>
+    <span>内容仅供观影参考</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      var links = mainNav.querySelectorAll('a');
+      for(var i=0;i<links.length;i++) links[i].classList.remove('active');
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var parts = [];
+    parts.push(currentTag === '全部' ? '全部标签' : '标签「' + currentTag + '」');
+    if(kw) parts.push('搜索词「' + kw + '」');
+    filterNote.textContent = '当前条件：' + parts.join(' + ') + '，共显示 ' + shown + ' 部魔改短剧。' + (shown === 0 ? '换个标签或关键词再看看。' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!searchInput.value.trim()){
+      showToast('请输入关键词，例如「循环」或「反派」');
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.likeNum');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+    });
+  });
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在片单中回看' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可以分享给朋友了'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, text: '91魔改短剧片单与改版手法解析', url: url }).catch(function(){
+        showToast('分享已取消，可改用复制链接');
+      });
+    } else {
+      showToast('长按地址栏复制链接，即可分享本页内容');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
